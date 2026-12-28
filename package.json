@@ -4,6 +4,10 @@
   "author": {
     "name": "gesslar"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gesslar/Explorer.git"
+  },
   "scripts": {
     "build": "npx -y @gesslar/muddy",
     "watch": "npx -y @gesslar/muddy -w",
