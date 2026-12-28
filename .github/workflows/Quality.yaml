@@ -11,5 +11,7 @@ jobs:
   Quality:
     uses: gesslar/Maint/.github/workflows/QualityMudlet.yaml@main
     secrets: inherit
+    permissions:
+      contents: read
     with:
       perform_testing: "${{ vars.PERFORM_TESTING || 'yes' }}"
